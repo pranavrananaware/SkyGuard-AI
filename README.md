@@ -10,6 +10,23 @@ The system combines **YOLOv8 object detection**, **BoT-SORT / ByteTrack multi-ob
 
 ---
 
+## Project Resources
+
+| Resource | Description |
+|---|---|
+| [GitHub Repository](https://github.com/pranavrananaware/SkyGuard-AI) | Private project source code |
+| [Demo Video 1 — Video Processing & Object Tracking](https://drive.google.com/file/d/1RZQxf6V5N60tA-USwF3-JMjUWh_EnEwq/view) | Video ingestion, object detection, tracking, and evidence |
+| [Demo Video 2 — Scene Understanding & AI Investigation](https://drive.google.com/file/d/1fcDXVQb4k-oeLL_ADiVuuXcC3XgUj1Xj/view) | Contextual analysis, security incidents, and AI Security Analyst |
+| [Demo Video 3 — Search, Analytics & Architecture](https://drive.google.com/file/d/13xTdZ3RqWLJltWqtt5rwoJ2qYtYS9naS/view) | Frame search, analytics, Facility Zones, and system architecture |
+| [Architecture Documentation](docs/ARCHITECTURE.md) | Component architecture and processing flow |
+| [Testing Documentation](docs/TESTING.md) | Automated testing information |
+| [Limitations](docs/LIMITATIONS.md) | Current prototype limitations |
+| Final Report (PDF) | Add the Google Drive link to the final report |
+
+> **Demo access:** The Google Drive videos should be shared with viewer access enabled so the FlytBase evaluator can open them.
+
+---
+
 ## Problem Statement
 
 Security operators reviewing drone or aerial surveillance footage face several challenges:
@@ -47,6 +64,7 @@ SkyGuard AI addresses these challenges by separating frame-level detections from
 - Generates annotated evidence frames with bounding boxes, object classes, confidence scores, and tracking IDs.
 
 **Important metric distinction:**
+
 - Total detections represent object observations across processed frames.
 - Unique tracked objects represent distinct tracking IDs within a video session.
 - Tracking IDs are temporary associations and do not identify real-world individuals.
@@ -312,7 +330,7 @@ Run the automated test suite:
 python -m pytest tests/ -v --tb=short
 ```
 
-**Latest verified test result: 114 tests passed.**
+**Latest reported test result: 114 tests passed.**
 
 See [docs/TESTING.md](docs/TESTING.md) for testing details.
 
@@ -430,9 +448,11 @@ These are future development opportunities, not claims about currently implement
 
 **Developer:** Pranav Pradeep Rananaware
 
-**GitHub Repository:** [https://github.com/pranavrananaware/SkyGuard-AI](https://github.com/pranavrananaware/SkyGuard-AI)
+**GitHub Repository:** [SkyGuard AI](https://github.com/pranavrananaware/SkyGuard-AI)
 
 The repository contains the application source code, automated tests, technical documentation, and final submission report.
+
+The demonstration videos are linked in the [Project Resources](#project-resources) section above.
 
 ---
 
